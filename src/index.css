@@ -1,13 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Extra stílus, hogy a háttér és az animációk jobban mutassanak */
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: 'Inter', sans-serif;
+  background-color: #faf6f2;
+  color: #2b1e16;
+  transition: background 0.4s ease;
+}
+/* Light mode input styling */
+:root input,
+:root textarea,
+:root select {
+  color: #111;
+  caret-color: #111;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.dark input,
+.dark textarea,
+.dark select {
+  color: #fff;
+  caret-color: #fff;
+}
+:root input::placeholder,
+:root textarea::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
 }
